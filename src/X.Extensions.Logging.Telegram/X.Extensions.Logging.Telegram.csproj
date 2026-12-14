@@ -35,7 +35,7 @@
     <!-- Keep LTS consumers (.NET 10, .NET Framework) on Microsoft.Extensions 10.x;
          only the net11.0 build depends on Microsoft.Extensions 11.x. -->
     <ItemGroup Condition="'$(TargetFramework)' != 'net11.0'">
-        <PackageReference Include="Microsoft.Extensions.Logging.Configuration" Version="10.0.15" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Configuration" Version="11.0.1" />
     </ItemGroup>
 
     <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
